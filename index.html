@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abednego Jackson| ICT Practitioner, Data & GIS Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Three.js CDN for interactive 3D hero visual -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">A. M. Jackson</a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle Dark/Light Mode">
+          ☀️
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Toggle menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Interactive 3D Canvas -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Open University of Tanzania • BSc ICT</span>
+        <h1>Hi, I'm <span class="accent">Abednego Jackson</span></h1>
+        <p class="subtitle">
+          ICT Systems &amp; Data Practitioner bridging secondary STEM education with Python ETL pipelines, offline-first web/mobile applications, and QGIS spatial analysis.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener" class="btn btn-outline">
+            GitHub Profile
+          </a>
+        </div>
+      </div>
+      <div class="hero-3d-column">
+     <div class="hero-3d-wrapper">
+       <canvas id="hero-3d-canvas"></canvas>
+     </div>
+     <p class="hint-text">💡 Tip: Drag or hover over the 3D spatial mesh to interact.</p>
+   </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Based in Tanzania, I combine hands-on experience as a secondary school Biology educator with a deep interest in software development, data engineering, and Geographic Information Systems (GIS).
+          </p>
+          <p>
+            Currently pursuing my <strong>Bachelor of Science in ICT</strong> at the Open University of Tanzania and completing a three-month data science coursework in the <strong>University of Tokyo's  Matsuo Lab's September 2026 GCI Program</strong>. My goal is to fully transition into ICT field, focusing on building resilient, offline-first tools and automated data workflows tailored for local institutions and businesses.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card tilt-card">
+            <h3>Offline-First</h3>
+            <p>Architecting apps with IndexedDB &amp; local persistence for low-connectivity environments.</p>
+          </div>
+          <div class="stat-card tilt-card">
+            <h3>Data &amp; GIS</h3>
+            <p>Spatial analysis in QGIS (EPSG:32737) and automated Python/SQL ETL pipelines.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section alt-bg">
+    <div class="container">
+      <h2 class="section-title">Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-group tilt-card">
+          <h3>Web &amp; Mobile</h3>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript (ES6+)</span>
+            <span>Three.js</span>
+            <span>Next.js</span>
+            <span>Capacitor</span>
+            <span>IndexedDB</span>
+          </div>
+        </div>
+        <div class="skill-group tilt-card">
+          <h3>Data &amp; Backend</h3>
+          <div class="tags">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>SQL / PostgreSQL</span>
+            <span>SQLAlchemy</span>
+            <span>ETL Pipelines</span>
+            <span>Git &amp; GitHub</span>
+          </div>
+        </div>
+        <div class="skill-group tilt-card">
+                    <h3>GIS &amp; Spatial Analysis</h3>
+          <div class="tags">
+            <span>QGIS</span>
+            <span>Spatial Joins &amp; UTM</span>
+            <span>Copernicus / USGS Data</span>
+            <span>OpenStreetMap</span>
+          </div>
+        </div>
+        <div class="skill-group tilt-card">
+          <h3>Systems &amp; IT Support</h3>
+          <div class="tags">
+            <span>Windows Administration</span>
+            <span>Linux CLI</span>
+            <span>Help Desk &amp; Troubleshooting</span>
+            <span>Hardware &amp; Peripherals</span>
+            <span>Local Network Setup</span>
+            <span>IT Automation</span>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="filter-buttons" id="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web &amp; Mobile</button>
+          <button class="filter-btn" data-filter="data">Data &amp; GIS</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card tilt-card" data-category="web">
+          <div class="project-top">
+            <span class="project-tag">Android &amp; Mobile (In Progress)</span>
+            <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener" class="repo-link">Code ↗️</a>
+          </div>
+          <h3>Budget Tracking &amp; Daily Task Planner</h3>
+          <p>
+            An offline-first native Android application built with Kotlin and Jetpack Compose for tracking daily expenses against monthly income alongside personal planning and to-do task lists without requiring continuous internet access.
+          </p>
+          <div class="tags">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>Offline-First</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card tilt-card" data-category="web">
+          <div class="project-top">
+            <span class="project-tag">Android &amp; EdTech</span>
+            <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener" class="repo-link">Code ↗️</a>
+          </div>
+          <h3>Michango ya Shule — School Contributions Tracker</h3>
+          <p>
+            An offline-first Android application built with Kotlin, Jetpack Compose, and Room SQLite to manage student rosters by class, stream (Mkondo), and Kitongoji while tracking cash and food contributions (Maharage/Mahindi), paid/unpaid filters, and remaining balances.
+          </p>
+          <div class="tags">
+            <span>Kotlin</span>
+            <span>Jetpack Compose</span>
+            <span>Room SQLite</span>
+          </div>
+        </article>
+        <!-- Project 3 -->
+        <article class="project-card tilt-card" data-category="data">
+          <div class="project-top">
+            <span class="project-tag">Data Engineering</span>
+            <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener" class="repo-link">Code ↗️</a>
+          </div>
+          <h3>Automated Python &amp; SQL ETL Pipeline</h3>
+          <p>
+            A modular Extract-Transform-Load template utilizing Python, Pandas, and SQLAlchemy to clean, validate, and ingest operational CSV records into PostgreSQL/Supabase databases.
+          </p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>PostgreSQL</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card tilt-card" data-category="data">
+          <div class="project-top">
+            <span class="project-tag">GIS &amp; Spatial Analysis</span>
+            <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener" class="repo-link">Code ↗️</a>
+          </div>
+          <h3>Regional Ward &amp; Infrastructure Spatial Analysis</h3>
+          <p>
+            Geospatial vector processing workflow in QGIS using WGS 84 / UTM Zone 37S (EPSG:32737) to compute ward surface areas, road network lengths, and village attribute joins.
+          </p>
+          <div class="tags">
+            <span>QGIS</span>
+            <span>EPSG:32737</span>
+            <span>OpenStreetMap</span>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card tilt-card" data-category="web">
+          <div class="project-top">
+            <span class="project-tag">Interactive 3D Web</span>
+            <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener" class="repo-link">Code ↗️</a>
+          </div>
+          <h3>3D Interactive Developer Portfolio</h3>
+          <p>
+            Responsive portfolio website built from scratch using semantic HTML5, CSS Grid/Flexbox, vanilla JavaScript, and Three.js WebGL rendering as part of the GDG on Campus, Web Development Bootcamp Challenge from the University of Education, Winneba.
+          </p>
+          <div class="tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>Three.js</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section alt-bg">
+    <div class="container contact-wrapper">
+      <div class="contact-info">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>
+          Interested in collaborating on web applications, Python data automation, or local ICT initiatives? Send a message directly below.
+        </p>
+        <ul class="contact-links">
+          <li><strong>Location:</strong> Tanzania (EAT / UTC+3)</li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/[Your-GitHub-Username]" target="_blank" rel="noopener">github.com/[Your-GitHub-Username]</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/[Your-LinkedIn-Handle]" target="_blank" rel="noopener">linkedin.com/in/[Your-LinkedIn-Handle]</a></li>
+        </ul>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="e.g., Amina Juma" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="amina@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        <p id="form-feedback" class="form-feedback" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Abednego Jackson. Built for the GDG Web Development Bootcamp Challenge.</p>
+    </div>
+  </footer>
+</body>
+</html>
